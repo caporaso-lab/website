@@ -11,3 +11,20 @@ import { ANALYTICS } from 'astrowind:config';
     />
   ) : null
 }
+
+<!-- Privacy-friendly analytics by Plausible -->
+<script is:inline async src="https://stats.rachis.org/js/pa-jvLBJTiuAsF0RFDreQYQz.js"></script>
+<script is:inline>
+  /* eslint-disable @typescript-eslint/no-unused-expressions, prefer-rest-params -- Plausible's snippet as supplied */
+  (window.plausible =
+    window.plausible ||
+    function () {
+      (plausible.q = plausible.q || []).push(arguments);
+    }),
+    (plausible.init =
+      plausible.init ||
+      function (i) {
+        plausible.o = i || {};
+      });
+  plausible.init();
+</script>

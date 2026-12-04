@@ -41,6 +41,9 @@ Static files served as-is (e.g., poster PNG thumbnails) are in `public/`.
 The site is built and served by the Cloudflare Pages project `caplab-website-2`, in the lab's Cloudflare account.
 Every push to `main` deploys to production, and every other branch gets a preview build at its own `*.caplab-website-2.pages.dev` address.
 
+Pageviews are counted by the self-hosted [Plausible](https://plausible.io) instance at <https://stats.rachis.org> (site `caplab.dev`), whose tags are in `src/components/common/Analytics.astro`.
+The Google Analytics component in the same file renders nothing while `analytics.vendors.googleAnalytics.id` in `src/config.yaml` is `null`.
+
 The canonical address is `https://www.caplab.dev`.
 It is set as `site` in `src/config.yaml`, which generates the canonical tags, the sitemap and the `Sitemap:` line in `robots.txt`.
 `www.caplab.dev` is a custom domain on the Pages project, reached through a DNS-only CNAME to `caplab-website-2.pages.dev` in the `caplab.dev` zone, which Greg manages in a separate Cloudflare account.
