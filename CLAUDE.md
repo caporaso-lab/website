@@ -78,6 +78,12 @@ The favicons in `src/assets/favicons/` are the 🦠 microbe from [Noto Emoji](ht
 `favicon.ico` (16, 32 and 48 px PNGs) and `apple-touch-icon.png` (180 px on white, because iOS fills transparency with black) were rendered from it with `sharp` from `node_modules`.
 Apple's emoji artwork is not licensed for reuse, so take any replacement from an openly licensed set (Noto, Twemoji, Fluent).
 
+### rachis icon
+
+The rachis-library card on the front page uses the official `rachis` symbol from [rachis-org/logos](https://github.com/rachis-org/logos).
+`src/assets/images/rachis-icon-lightmode.svg` and `rachis-icon-darkmode.svg` are that repository's `vector/favicon/rachis-favicon-lightmode.svg` and `rachis-favicon-darkmode.svg`, unchanged (their SHA-256 matches its `manifest.json`).
+They are the fixed-color versions rather than the adaptive SVG, because the site's light/dark toggle sets a class and the adaptive SVG follows `prefers-color-scheme`.
+
 ### PDFs
 
 Never commit PDFs to the repository.
